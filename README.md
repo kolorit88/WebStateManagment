@@ -1,2 +1,2 @@
-Лаба тут обязательно появится, ей нужно время...
-![](https://avatars.mds.yandex.net/i?id=b82231e3b7df6d2f1ab8336668f814e6_l-5233014-images-thumbs&n=13)
+Чтбы заново не выкладывать на хостинг, тут сразу 2 лабы
+https://github.com/kolorit88/to-do-list-vue?tab=readme-ov-file
